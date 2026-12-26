@@ -1,0 +1,285 @@
+{
+ "url": "https://www.namesilo.com/sign-up",
+ "title": "Sign Up",
+ "text": "Support\nDomains\nHosting\nSecurity\nEmail\nOther Services\nAbout Us\nLog In\nSign Up",
+ "inputs": [
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "",
+   "id": "",
+   "ph": "domain.com",
+   "txt": "",
+   "r": [
+    999,
+    16,
+    176,
+    32
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    1147,
+    23,
+    18,
+    18
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    1183,
+    21,
+    22,
+    22
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    1213,
+    20,
+    24,
+    24
+   ]
+  }
+ ],
+ "iframes": [
+  {
+   "src": "",
+   "r": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
+ "links": [
+  {
+   "t": "",
+   "h": "/"
+  },
+  {
+   "t": "Support",
+   "h": "/support/v2"
+  },
+  {
+   "t": "Domain Name Search",
+   "h": "/domain/search-domains"
+  },
+  {
+   "t": "Transfer a Domain",
+   "h": "/domain/transfer-domains"
+  },
+  {
+   "t": "Marketplace",
+   "h": "/marketplace"
+  },
+  {
+   "t": "Backorder a Domain",
+   "h": "https://catch.club/auctions#NameSilo?utm_source=NameSilo"
+  },
+  {
+   "t": "Discount Program",
+   "h": "/discount-program"
+  },
+  {
+   "t": "Pricing",
+   "h": "/pricing"
+  },
+  {
+   "t": "WHOIS",
+   "h": "/whois"
+  },
+  {
+   "t": "New Promotions",
+   "h": "/discounts-and-promotions"
+  },
+  {
+   "t": "Hosting",
+   "h": "/hosting"
+  },
+  {
+   "t": "SSL Certificates",
+   "h": "/ssl"
+  },
+  {
+   "t": "Free Domain Privacy",
+   "h": "/support/v2/articles/domain-manager/whois-privacy"
+  },
+  {
+   "t": "Email Plans",
+   "h": "/email"
+  },
+  {
+   "t": "Titan Business Email",
+   "h": "/email/titan"
+  },
+  {
+   "t": "Google Business Email",
+   "h": "/email/google"
+  },
+  {
+   "t": "Free Email Forwarding",
+   "h": "/support/v2/articles/email/email-forwarding"
+  },
+  {
+   "t": "API",
+   "h": "/api-reference"
+  },
+  {
+   "t": "AI MCP Server",
+   "h": "https://mcp.namesilo.com"
+  },
+  {
+   "t": "Reseller Program",
+   "h": "/reseller"
+  },
+  {
+   "t": "Free Logo Maker",
+   "h": "/free-logo-maker"
+  },
+  {
+   "t": "About Us",
+   "h": "/about-us"
+  },
+  {
+   "t": "Log In",
+   "h": "/login"
+  },
+  {
+   "t": "Sign Up",
+   "h": "/sign-up"
+  },
+  {
+   "t": "",
+   "h": "/"
+  },
+  {
+   "t": "",
+   "h": "https://twitter.com/namesilo"
+  },
+  {
+   "t": "",
+   "h": "https://www.linkedin.com/company/namesilo"
+  },
+  {
+   "t": "",
+   "h": "https://www.facebook.com/namesilo"
+  },
+  {
+   "t": "",
+   "h": "https://www.youtube.com/channel/UCvS6kaUQdpfzz9j3OaJRQ7g"
+  },
+  {
+   "t": "Loyalty Program",
+   "h": "/loyalty-program"
+  },
+  {
+   "t": "Domains",
+   "h": "/domain/search-domains"
+  },
+  {
+   "t": "Transfer a Domain",
+   "h": "/domain/transfer-domains"
+  },
+  {
+   "t": "Marketplace",
+   "h": "/marketplace"
+  },
+  {
+   "t": "Pricing",
+   "h": "/pricing"
+  },
+  {
+   "t": "Create Account",
+   "h": "/sign-up"
+  },
+  {
+   "t": "Login",
+   "h": "/login"
+  },
+  {
+   "t": "Support Catalog",
+   "h": "/support/v2"
+  },
+  {
+   "t": "Contact Us",
+   "h": "/contact-us"
+  },
+  {
+   "t": "RDAP Disclosure Request Form",
+   "h": "/support/rdap"
+  },
+  {
+   "t": "WHOIS",
+   "h": "/whois"
+  },
+  {
+   "t": "Live Chat",
+   "h": "#"
+  },
+  {
+   "t": "BLOG",
+   "h": "/blog"
+  },
+  {
+   "t": "INVESTORS",
+   "h": "/investors/"
+  },
+  {
+   "t": "Start Shopping",
+   "h": "/domain/search-domains"
+  }
+ ],
+ "tag": "start",
+ "frames_all": [
+  "https://www.namesilo.com/sign-up",
+  "about:blank"
+ ],
+ "log": [
+  {
+   "job": "namesilo-b",
+   "repo": "Ayanh4x/ui-check-z3k15l",
+   "ev": "start",
+   "t": "17:50:13"
+  },
+  {
+   "m": "POST",
+   "s": 200,
+   "u": "namesilo.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.27586762194066206:1798305082:_mz6DR1VtD4GbILsAVD_4HO3ak_1TF5julJ9jdq8U98/a701ed393d807301",
+   "post": "7jtr+YhFAD8W39TdYgjazPwQ4oUasfaXZ9$dLXH1HoT0vsNtSEXA4rrA$UFgh8DUPlb8zik8tNiPIyqb-ah-s-QsnSqQ7s0vFLQsJU$HL3HrTH0Ujis-5i9WLo2jth1ER1tT0fNBUxPOTWXdHHg3x-VTsWq$$Fk3eJj9YPM4xNkHonsTv8H1-8tjt$Z+wz0pvwh4ROYFtjX8TN6jNpieWp8DSowRARoj0iBbLTdEp32nqPZLhsMkB+doiaJt9NPY$YYSPgy$-M99p5t2nAbYS3jSBZgW3xt6GO-Z4cg0EKbw",
+   "body": "",
+   "ev": "net",
+   "t": "17:50:20"
+  },
+  {
+   "m": "POST",
+   "s": 204,
+   "u": "https://www.namesilo.com/cdn-cgi/rum?",
+   "post": "{\"startTime\":1798307413815,\"pageloadId\":\"faf50dde-026f-45dc-9b25-424bbe0da293\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.namesilo.com/sign-up\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"161\",\"bv\":\"161\"},\"memory\":{\"totalJSHeapSize\":12117630,\"usedJ",
+   "body": "",
+   "ev": "net",
+   "t": "17:50:20"
+  }
+ ],
+ "seq": 1,
+ "shot": "shot_001.jpg"
+}
